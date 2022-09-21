@@ -14,3 +14,4 @@ Workflow
 5. Create a merge request to the ‘ideas’ branch 
 6. Assign Yesid to the merge request
 7. In the merge description, indicate the ideas you worked on. 
+8. Repeat 3-7 steps.
